@@ -756,7 +756,8 @@ body{
 (function () {
   var el = document.getElementById(&#x27;m17loader&#x27;);
   var m = location.href.match(/[?&amp;]id=(\d+)/);
-  var curso = m ? m[1] : null;
+  var c = document.body.className.match(/(?:^|\s)course-(\d+)/);
+  var curso = c ? c[1] : (m ? m[1] : null);
   var urlGuia = &#x27;https://marcosxhernandez.github.io/unq-moodle/clases/Clase%2017%20-%20Recuperatorio.html&#x27;;
 
   Promise.all([

@@ -1,0 +1,192 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clave Recuperatorio 2° Parcial</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=Inter:wght@400;500;600;700&display=swap"><style>
+:root{
+  --ink:#17161d; --soft:#45434f; --muted:#6b6975; --line:#d8d5dd; --hair:#ebe9ee;
+  --wine:#8a1130; --wine-tint:#fbf1f3;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+h1,h2,p,ul,li{margin:0;padding:0}
+ul{list-style:none}
+html{background:#fff}
+body{
+  max-width:178mm; margin:0 auto; padding:10mm 0 12mm;
+  font-family:var(--sans); font-size:10.5pt; line-height:1.28; color:var(--ink);
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+b,strong{font-weight:600}
+code{font-family:'SF Mono',Menlo,Consolas,monospace;font-size:.92em;background:var(--wine-tint);padding:0 1mm;border-radius:.8mm;color:var(--wine)}
+
+/* ---------- encabezado ---------- */
+.kicker{display:flex;align-items:center;gap:3mm;margin-bottom:1.8mm}
+.kicker span{font-size:8.5pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--wine);max-width:100%}
+.kicker i{flex:1;height:0;border-top:.6pt solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}
+h1{font-family:var(--serif);font-weight:520;font-size:17pt;line-height:1.1;letter-spacing:-.01em}
+.tema{display:inline-block;margin-top:1.2mm;font-family:var(--serif);font-style:italic;font-size:12pt;color:var(--wine);background:var(--wine-tint);padding:.8mm 3.6mm;border-radius:5mm}
+.alumno{flex:none;width:68mm;display:grid;grid-template-columns:1fr 1fr;gap:0 4mm}
+.alumno div{border-bottom:.7pt solid var(--ink);height:8mm;padding-top:.4mm}
+.alumno div.full{grid-column:1/-1}
+.alumno span{font-size:7.5pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- datos clave ---------- */
+.datos{display:grid;margin:2.5mm 0 1.8mm;border-top:1.4pt solid var(--ink);border-bottom:.6pt solid var(--line)}
+.datos div{padding:.7mm 3mm .8mm 0}
+.datos div+div{padding-left:3.5mm;border-left:.6pt solid var(--line)}
+.datos>div>b{display:block;font-size:7.8pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--wine);margin-bottom:.4mm}
+.datos span{font-size:10pt}
+.nota{font-size:10pt;color:var(--soft);margin:0 0 1.8mm}
+.intro{font-size:10pt;margin:0 0 1.8mm;padding:1.4mm 0 1.6mm;border-bottom:.6pt solid var(--line)}
+.intro b.lbl-intro{display:block;font-size:7.8pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-bottom:.6mm}
+.prestep{display:grid;grid-template-columns:5mm 1fr;column-gap:2.5mm;background:var(--wine-tint);border-radius:1mm;padding:1.4mm 2mm 1.5mm 0;margin:0 0 2.2mm;font-size:10pt}
+.prestep i{font-style:normal;font-weight:700;color:var(--wine);text-align:center}
+
+/* ---------- bloques ---------- */
+.bloque{margin-bottom:1mm}
+.bloque.corto{break-inside:avoid}
+.bloque h2{display:flex;align-items:baseline;gap:3mm;font-family:var(--serif);font-weight:560;font-size:12pt;line-height:1.15;padding-bottom:.4mm;border-bottom:.9pt solid var(--wine);margin-bottom:.4mm;break-after:avoid}
+.bloque h2 .n{font-family:var(--sans);font-weight:700;font-size:9.5pt;color:#fff;background:var(--wine);border-radius:1mm;padding:.2mm 2.1mm;min-width:8mm;text-align:center;transform:translateY(-.4mm)}
+.bloque h2 .sub{font-family:var(--sans);font-weight:400;font-size:9.5pt;color:var(--muted);margin-left:auto;text-align:right}
+.bloque h2 .pts{font-family:var(--sans);font-weight:700;font-size:8pt;color:var(--wine);background:var(--wine-tint);padding:.3mm 2.4mm;border-radius:4mm;margin-left:auto;white-space:nowrap}
+.item{font-size:10pt;display:grid;grid-template-columns:5mm 28mm 1fr 9mm;column-gap:2.5mm;align-items:start;padding:.3mm 0;border-bottom:.5pt solid var(--hair);break-inside:avoid}
+.item.full{grid-template-columns:5mm 1fr 9mm}
+.item:last-child{border-bottom:none}
+.ck{width:3.8mm;height:3.8mm;border:1pt solid var(--wine);border-radius:.7mm;margin-top:.7mm}
+.lbl{font-weight:600}
+.item .lead{font-weight:600;color:var(--wine)}
+.corr{width:7mm;height:4.4mm;border:.6pt solid var(--line);border-radius:.8mm;margin-top:.3mm;justify-self:end}
+.para{font-size:10pt;padding:.4mm 0 .4mm 7.5mm;border-bottom:.5pt solid var(--hair)}
+.para:last-child{border-bottom:none}
+
+/* ---------- tablas modelo ---------- */
+.tabla{width:calc(100% - 7.5mm);margin:.8mm 0 1mm 7.5mm;border-collapse:collapse;font-size:9.5pt;line-height:1.25}
+.tabla th,.tabla td{border:.6pt solid var(--ink);padding:.7mm 2mm;text-align:left;vertical-align:middle}
+.tabla th{background:var(--wine-tint);font-weight:600}
+.tabla th.ttl{background:var(--wine);color:#fff;text-align:center}
+.tabla .c{text-align:center}
+.tabla td{height:5mm}
+.tabla tr{break-inside:avoid}
+
+.cierre{border-top:.6pt solid var(--line);margin-top:2mm;padding-top:2.4mm;font-size:9.5pt;color:var(--soft);break-inside:avoid}
+
+/* ---------- impresión ---------- */
+@page{
+  size:A4; margin:16mm 13mm 18mm;
+  @bottom-left{content:"Informática · UNQ";font-family:'Inter',Arial,sans-serif;font-size:8pt;color:#8a8895}
+  @bottom-right{content:"Página " counter(page) " de " counter(pages);font-family:'Inter',Arial,sans-serif;font-size:8pt;color:#8a8895}
+}
+@media print{
+  body{max-width:none;padding:0}
+}
+@media screen and (max-width:640px){
+  body{padding:8mm 4mm}
+  .head{flex-direction:column;align-items:stretch}
+  .alumno{width:auto}
+  .datos{grid-template-columns:1fr !important}
+  .datos div+div{border-left:none;padding-left:0}
+  .item{grid-template-columns:5mm 1fr 9mm}
+  .item .lbl,.item .txt{grid-column:2}
+}
+
+.item{grid-template-columns:5mm 27mm 1fr 11mm;column-gap:2mm}
+.item.full{grid-template-columns:5mm 1fr 11mm}
+.corr{width:11mm;height:4.6mm;border:.6pt solid var(--line);border-radius:.8mm;margin-top:.2mm;justify-self:end;font-style:normal;font-size:8pt;color:var(--muted);text-align:right;padding-right:1.2mm;line-height:4.4mm}
+.bloque h2 .pts{margin-left:auto}
+.bloque h2 .pts b{font-weight:700}
+.nota{font-size:8.5pt;color:var(--soft);margin:0 0 1.2mm}
+.alumno div{height:7mm}
+.item{padding:.2mm 0}
+.bloque{margin-bottom:.6mm}
+.bloque h2{font-size:11.5pt;padding-bottom:.3mm;margin-bottom:.3mm}
+.tabla td{height:4.4mm}
+.tabla th,.tabla td{padding:.4mm 2mm}
+.datos{margin:2mm 0 1.2mm}
+.kicker{margin-bottom:1.2mm}
+
+/* ---------- mirada por departamento ---------- */
+.mirada{margin:0 0 2mm}
+.mirada .tabla{width:100%;margin:.8mm 0 0}
+.mirada .tabla th,.mirada .tabla td{font-size:8.6pt;vertical-align:top;height:auto;padding:.6mm 1.6mm}
+.mirada .tabla td.c{text-align:center;width:7mm}
+.mirada .tabla .ck{display:block;margin:.5mm auto 0}
+.mirada .tabla td.c{width:8mm;padding:.6mm 0}
+.mirada .tabla tr{break-inside:avoid}
+
+.tabla.dat td,.tabla.dat th{font-size:8.6pt;padding:.3mm 1.6mm;height:auto}
+.tabla .r{text-align:right}
+.tabla.dat{width:100%;margin:.8mm 0 1.2mm;table-layout:fixed}
+.tabla.dat code{word-break:break-all;white-space:normal}
+.tabla.dat td{overflow-wrap:anywhere}
+pre.tsv{tab-size:20;font-family:'SF Mono',Menlo,Consolas,monospace;font-size:7.6pt;line-height:1.25;background:#f7f6f9;border:.6pt solid var(--line);border-radius:1mm;padding:1.2mm 2mm;margin:.8mm 0 1.2mm;white-space:pre;overflow:auto}
+.bloque{margin-top:2.2mm}
+details.sol-d{margin:.6mm 0 0}
+details.sol-d summary{display:inline-block;cursor:pointer;list-style:none;font-size:7.8pt;font-weight:700;letter-spacing:.04em;color:#fff;background:#8a1130;border-radius:3mm;padding:.5mm 2.8mm}
+details.sol-d summary::-webkit-details-marker{display:none}
+details.sol-d[open] summary{background:#5c0b20}
+details.sol-d>div{margin:.8mm 0 .6mm;padding:1.2mm 2.2mm;background:#fdf1f2;border-left:1.2mm solid #8a1130;border-radius:.8mm;font-size:9pt;line-height:1.35}
+details.sol-d>div p{margin:.4mm 0}
+@media print{details.sol-d>div{break-inside:avoid}}
+.sub2{font-size:8.5pt;color:var(--soft);margin:.6mm 0}
+.h3{font-family:var(--serif);font-weight:560;font-size:11pt;border-bottom:.9pt solid var(--wine);margin:2.4mm 0 .8mm;padding-bottom:.3mm;break-after:avoid}
+
+.sh{margin:.8mm 0 1mm}
+.sh table{border-collapse:collapse;width:100%;table-layout:fixed}
+.sh th,.sh td{border:.5pt solid #cfd3d8;padding:.3mm 1.2mm;font-size:7.6pt;line-height:1.25;overflow-wrap:anywhere}
+.sh .cl th{background:#f1f3f4;color:#5f6368;font-weight:600;text-align:center;font-size:7pt;padding:.2mm}
+.sh .rn{background:#f1f3f4;color:#5f6368;text-align:center;font-size:7pt;white-space:nowrap;padding:.2mm 0}
+.sh .hd td{background:#0f7a5c;color:#fff;font-weight:700}
+.sh .r{text-align:right;white-space:nowrap;overflow-wrap:normal}
+.sh .hd td{font-size:6.6pt;overflow-wrap:anywhere}
+.sh .bad{background:#fdecec;color:#8a1130}
+.sh .al{background:#cde8d6;font-weight:600}
+.sh .me{background:#fdf0cc}
+.sh .ba{background:#f0e2e6}
+.sh .tot td{background:#f1f3f4;font-weight:700}
+.sh .sel td{background:#fff8d6;font-weight:700}
+.sh caption{caption-side:top;text-align:left;font-weight:700;font-size:8.6pt;padding:.4mm 0;color:#0f7a5c}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin:.8mm 0 1.2mm}
+.kpi{border:.6pt solid #cfd3d8;border-radius:1.5mm;padding:1.2mm 2mm;background:#fff}
+.kpi span{display:block;font-size:7.2pt;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.kpi b{display:block;font-family:var(--serif);font-size:13pt;font-weight:560;color:#0f7a5c;line-height:1.15}
+.bars{margin:.8mm 0 1.2mm}
+.bar{display:grid;grid-template-columns:30mm 1fr 30mm;gap:2mm;align-items:center;font-size:8.2pt;margin:.4mm 0}
+.bar i{display:block;height:3.4mm;background:#0f7a5c;border-radius:.6mm}
+.bar em{font-style:normal;text-align:right}
+.dd{display:flex;justify-content:space-between;align-items:center;border:.8pt solid #8a8f94;border-radius:1mm;padding:.5mm 2mm;margin-top:.8mm;background:#fff;font-weight:600;font-size:10pt;color:#17161d}
+.dd:after{content:'\25BE';color:#5f6368;margin-left:2mm}
+.dd.in:after{content:''}
+.ref{font-weight:400;letter-spacing:0;text-transform:none;color:#8a8f94}
+.fx{font-size:8.6pt;color:var(--soft);margin:.4mm 0 1.4mm}
+.box{background:#eef6f1;border:.6pt solid #b9d8c6;border-radius:1mm;padding:1.2mm 2.2mm;font-size:9pt;margin:0 0 1.6mm}
+
+/* encabezado común a los recuperatorios */
+h1,h2,p,ul,li{margin:0;padding:0}
+body{
+  max-width:178mm; margin:0 auto; padding:10mm 0 12mm;
+  font-family:var(--sans); font-size:10.5pt; line-height:1.28; color:var(--ink);
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+.kicker{display:flex;align-items:center;gap:3mm;margin-bottom:1.8mm}
+.kicker span{font-size:8.5pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--wine);max-width:100%}
+.kicker i{flex:1;height:0;border-top:.6pt solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}
+h1{font-family:var(--serif);font-weight:520;font-size:17pt;line-height:1.1;letter-spacing:-.01em}
+.tema{display:inline-block;margin-top:1.2mm;font-family:var(--serif);font-style:italic;font-size:12pt;color:var(--wine);background:var(--wine-tint);padding:.8mm 3.6mm;border-radius:5mm}
+.alumno{flex:none;width:68mm;display:grid;grid-template-columns:1fr 1fr;gap:0 4mm}
+.alumno div{border-bottom:.7pt solid var(--ink);height:8mm;padding-top:.4mm}
+.alumno div.full{grid-column:1/-1}
+.alumno span{font-size:7.5pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.datos{display:grid;margin:2.5mm 0 1.8mm;border-top:1.4pt solid var(--ink);border-bottom:.6pt solid var(--line)}
+.datos div{padding:.7mm 3mm .8mm 0}
+.datos div+div{padding-left:3.5mm;border-left:.6pt solid var(--line)}
+.datos>div>b{display:block;font-size:7.8pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--wine);margin-bottom:.4mm}
+.datos span{font-size:10pt}
+@page{
+  size:A4; margin:16mm 13mm 18mm;
+  @bottom-left{content:"Informática · UNQ";font-family:'Inter',Arial,sans-serif;font-size:8pt;color:#8a8895}
+  @bottom-right{content:"Página " counter(page) " de " counter(pages);font-family:'Inter',Arial,sans-serif;font-size:8pt;color:#8a8895}
+}
+@media print{body{max-width:none;padding:0}}
+</style></head><body>
+<div class="kicker"><span>Informática · UNQ · Uso docente, no se entrega</span><i></i></div><div class="head"><div><h1>Clave de corrección · Recuperatorio del 2° Parcial</h1><div class="tema">Tema: Ventas de una cooperativa yerbatera</div></div></div><p class="fx"><b>Debe dar:</b> 40 ventas tras limpiar · 18 Grandes · total $ 121.585.000. Fila 2: Yerba compuesta 500 g, total $ 1.430.000.</p><div class="h3">Ítem por ítem</div><table class="tabla dat"><colgroup><col style="width:18%"><col style="width:8%"><col style="width:74%"></colgroup><tr><th>Ítem</th><th>Pts</th><th>Cómo se corrige</th></tr><tr><td>Importar</td><td>5</td><td>Archivo → Importar → Subir → Insertar hojas nuevas. Configuración regional Argentina.</td></tr><tr><td>Copia</td><td>4</td><td>Clic derecho en la pestaña VENTAS → Duplicar → TRABAJO.</td></tr><tr><td>Limpieza</td><td>12</td><td>Espacios (6 pts): Datos → Limpieza de datos → Recortar espacios en blanco. Repetidos (6 pts): Datos → Limpieza de datos → Quitar duplicados (se va una V-112).</td></tr><tr><td>Formato</td><td>4</td><td>Negrita y Ver → Inmovilizar → 1 fila.</td></tr><tr><td>Producto</td><td>7</td><td><code>=BUSCARX(C2;PRODUCTOS!$A$2:$A$7;PRODUCTOS!$B$2:$B$7)</code></td></tr><tr><td>Precio</td><td>7</td><td><code>=BUSCARX(C2;PRODUCTOS!$A$2:$A$7;PRODUCTOS!$C$2:$C$7)</code></td></tr><tr><td>Total</td><td>6</td><td><code>=E2*G2</code></td></tr><tr><td>Tamaño</td><td>6</td><td><code>=SI(H2>=3000000;"Grande";"Chica")</code></td></tr><tr><td>Colores</td><td>4</td><td>Rango A2:I41, fórmula personalizada <code>=$I2="Grande"</code></td></tr><tr><td>Selector</td><td>6</td><td>Validación de datos, lista de un intervalo: PRODUCTOS!B2:B7.</td></tr><tr><td>Ventas</td><td>6</td><td><code>=CONTAR.SI(TRABAJO!$F$2:$F$41;A4)</code></td></tr><tr><td>Paquetes</td><td>6</td><td><code>=SUMAR.SI(TRABAJO!$F$2:$F$41;A4;TRABAJO!$E$2:$E$41)</code></td></tr><tr><td>Pesos</td><td>6</td><td><code>=SUMAR.SI(TRABAJO!$F$2:$F$41;A4;TRABAJO!$H$2:$H$41)</code></td></tr><tr><td>Grandes</td><td>6</td><td><code>=CONTAR.SI.CONJUNTO(TRABAJO!$F$2:$F$41;A4;TRABAJO!$I$2:$I$41;"Grande")</code></td></tr><tr><td>Resumen</td><td>7</td><td>B11: <code>=SUMAR.SI(TRABAJO!$F$2:$F$41;A11;TRABAJO!$H$2:$H$41)</code> · B17: <code>=SUMA(B11:B16)</code></td></tr><tr><td>Gráfico</td><td>6</td><td>Insertar → Gráfico, barras o columnas sobre A10:B16, con título.</td></tr><tr><td>Entrega</td><td>2</td><td>Versión «Entrega recuperatorio», permiso de Comentador, sin errores, enlace en el campus.</td></tr></table><div class="h3">Valores por producto</div><table class="tabla dat"><colgroup><col style="width:32%"><col style="width:15%"><col style="width:17%"><col style="width:22%"><col style="width:14%"></colgroup><tr><th>Producto</th><th>Ventas (C4)</th><th>Paquetes (E4)</th><th>Total (G4 y resumen)</th><th>Grandes (A7)</th></tr><tr><td>Yerba con palo 1 kg</td><td>5</td><td>3.450</td><td>14.490.000</td><td>3</td></tr><tr><td>Yerba sin palo 1 kg</td><td>11</td><td>10.800</td><td>51.840.000</td><td>9</td></tr><tr><td>Yerba orgánica 500 g</td><td>6</td><td>3.850</td><td>13.475.000</td><td>2</td></tr><tr><td>Yerba compuesta 500 g</td><td>9</td><td>7.650</td><td>19.890.000</td><td>2</td></tr><tr><td>Mate cocido x50</td><td>6</td><td>3.350</td><td>6.365.000</td><td>0</td></tr><tr><td>Yerba suave 1 kg</td><td>3</td><td>3.450</td><td>15.525.000</td><td>2</td></tr></table><p class="sub2">BUSCARV con coincidencia exacta vale igual que BUSCARX.</p><p class="sub2">De 70 a 100 puntos: promoción directa. De 50 a 69: Trabajo Final.</p>
+</body></html>
